@@ -2,9 +2,8 @@ from pathlib import Path
 
 
 REVIEW = (
-    "The Moon’s tasting menu is beautifully plated in craters, but every course is cold, "
-    "the waiter disappears for a fortnight, and the bill arrives in phases: two stars "
-    "for atmosphere, one for service."
+    "The Moon takes reservations by phase, seats you in a crater, and serves one cold stone "
+    "so slowly that by dessert you’ve paid for a new night: clever room, dreadful kitchen."
 )
 
 
